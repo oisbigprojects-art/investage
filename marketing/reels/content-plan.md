@@ -42,4 +42,19 @@ Akkauntda 5 ta post, 14 obunachi. Faqat Instagram API raqamlari:
 Keyingi hafta uchun yangi mavzular (faktlar joylashdan oldin ishonchli manbadan tekshiriladi, manba caption'da):
 29. [E] Haqiqiy voqea: Instagram'ni Facebook 2012-yilda 1 mlrd $ ga sotib olgan, o'shanda jamoasi juda kichik bo'lgan (xodimlar sonini manbadan tekshirish)
 30. [E] Haqiqiy voqea: WhatsApp asoschisi Brian Acton'ni 2009-yilda Facebook ishga olmagan, 2014-yilda Facebook WhatsApp'ni sotib olgan (summani manbadan tekshirish)
-31. [S] Savol formati (020 kabi): do'stingiz g'oyangizga 50% ulush so'rasa, berasizmi? Ha/yo'q izoh savoli; ulush va vesting sodda tilda (moliyaviy maslahat emas)
+31. [S] Savol formati (020 kabi): do'stingiz g'oyangizga 50% ulush so'rasa, berasizmi? Ha/yo'q izoh savoli; ulush va vesting sodda tilda (moliyaviy maslahat emas) — JOYLANGAN (027)
+
+## 2026-11-29 haftalik hisobot (23–29-noyabr)
+6 ta Reels (023–029, 025 siz). Faqat Instagram API raqamlari, 2026-11-29 ~21:38 holati (Toshkent vaqti). Foiz — o'rtacha tomosha / video uzunligi:
+- 028 Do'st bilan biznes, 2-qism (28 s): 1 420 ko'rish, 1 122 akkaunt, 25 like, 1 saqlash, 2 ulashish; o'rtacha tomosha 20,2 s (72%), 3 soniyada o'tkazish 51,1% — haftaning eng yaxshisi.
+- 027 Do'st 50% ulush so'rasa (48 s): 1 183 ko'rish, 1 008 akkaunt, 29 like, 4 saqlash, 1 ulashish; 16,9 s (35%), o'tkazish 44,3% (eng past). 149 izohning ko'pi ketma-ket yozilgan "+", real signal deb hisoblanmaydi.
+- 029 Apple'ning uchinchi sherigi (35 s, joylanganiga ~1 kun): 248 ko'rish, 162 akkaunt, 7 like, 1 ulashish; 9,5 s (27%), o'tkazish 55,4% — erta natija.
+- 024 Uzum (45 s): 164 ko'rish, 131 akkaunt, 13 like, 1 saqlash; 5,2 s (12%), o'tkazish 66,4%.
+- 023 Payme (36 s): 153 ko'rish, 125 akkaunt, 14 like; 4,8 s (13%), o'tkazish 77,8%.
+- 026 100 mln qayerdan (47 s): 116 ko'rish, 61 akkaunt, 16 like, 1 ulashish; 10,6 s (23%), o'tkazish 62,7%.
+- Xulosa: do'st va sherik haqidagi ikkita video (027, 028) eng ko'p akkauntga yetdi. Eng qisqa video (028) nisbatan eng uzoq ko'rildi. Kompaniya tarixi (023, 024, 029) ancha kam yetdi. Namuna kichik va videolarning uslubi, uzunligi, joylangan vaqti har xil, shuning uchun sababi isbotlanmagan. Saqlash va ulashish hali juda kam.
+
+Keyingi hafta uchun yangi mavzular (25–30 s, odamlar orasidagi dilemma, javob video o'rtasida; to'qima misol; huquqiy gaplar joylashdan oldin lex.uz dan tekshiriladi):
+32. [S] Birinchi xodimingiz maosh o'rniga ulush so'rasa, berasizmi? Maosh va ulush farqi, vesting
+33. [S] Bir sherik pul tikdi, ikkinchisi ishlaydi: ulush qanday bo'linadi? Pul va mehnat hissasini oldindan yozib kelishish
+34. [S] Sherigingiz sizdan so'ramay biznes nomidan katta xarajat qildi: buning oldini qanday olish mumkin? Qaysi qarorlarni birga qabul qilishni oldindan yozish

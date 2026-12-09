@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "uz.investage.app",
+      "sha256_cert_fingerprints": [
+        "18:CC:45:A9:9B:06:03:20:F5:8C:3C:FB:83:64:BE:EB:BB:BC:C8:E3:0D:77:AD:97:BD:76:6B:CA:E9:45:8D:6A"
+      ]
+    }
+  }
+]

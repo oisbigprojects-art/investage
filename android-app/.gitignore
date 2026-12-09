@@ -1,0 +1,5 @@
+# Bubblewrap twa-manifest.json dan qayta yaratadi; kalit va build natijalari commit qilinmaydi
+*
+!.gitignore
+!twa-manifest.json
+!README.md
